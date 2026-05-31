@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "population-simulate"
+version = "0.1.0"
+description = "半田市（愛知県）の在宅患者数 将来予測シミュレーション（2030/2040/2050年）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+population-simulate = "population_simulate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
